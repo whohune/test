@@ -1,0 +1,7 @@
+{
+ "button": true,
+ "toggle": "collapse",
+ "target": "#main-navigation",
+ "target_is_menu": true,
+ "menu_label": "Primary site navigation"
+}

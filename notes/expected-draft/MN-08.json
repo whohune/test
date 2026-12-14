@@ -1,0 +1,122 @@
+{
+ "/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Home"
+ },
+ "/breads/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Breads"
+ },
+ "/breads/anadama-bread/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Anadama"
+ },
+ "/breads/anpan/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Anpan"
+ },
+ "/breads/appam-hoppers/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Appam"
+ },
+ "/breads/arepa/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Arepa"
+ },
+ "/breads/bagel/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Bagel"
+ },
+ "/breads/baguette-french-stick-french-bread/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Baguette"
+ },
+ "/breads/bammy/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Bammy"
+ },
+ "/breads/bazin/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Bazin"
+ },
+ "/breads/bhakri/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Bhakri"
+ },
+ "/breads/black-bread/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Black bread"
+ },
+ "/breads/bolani/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Bolani"
+ },
+ "/locations/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Locations"
+ },
+ "/locations/new-york/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Hof"
+ },
+ "/locations/reykjavik/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Reykjavik"
+ },
+ "/locations/london/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Vik"
+ },
+ "/locations/wellington/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Selfoss"
+ },
+ "/locations/hofn/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Höfn"
+ },
+ "/locations/akranes/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Akranes"
+ },
+ "/blog/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+ },
+ "/blog/wild-yeast/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Tracking Wild Yeast"
+ },
+ "/blog/bread-circuses/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Bread and Circuses"
+ },
+ "/blog/icelandic-baking/": {
+  "status": 200,
+  "title": "Wagtail demo bakery The Great Icelandic Baking Show"
+ },
+ "/blog/joy-baking-soda/": {
+  "status": 200,
+  "title": "Wagtail demo bakery The Joy of (Baking) Soda"
+ },
+ "/blog/sliced-bread/": {
+  "status": 200,
+  "title": "Wagtail demo bakery The Greatest Thing Since Sliced Bread"
+ },
+ "/blog/desserts-benefits/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Desserts with Benefits"
+ },
+ "/gallery/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Gallery"
+ },
+ "/contact-us/": {
+  "status": 200,
+  "title": "Wagtail demo bakery Contact Us"
+ },
+ "/about/": {
+  "status": 200,
+  "title": "Wagtail demo bakery About"
+ }
+}

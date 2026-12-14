@@ -1,0 +1,38 @@
+{
+ "buttons": [
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ]
+ ],
+ "followed": {
+  "/blog/tags/yeast": {
+   "redirects": [
+    [
+     "/blog/tags/yeast/",
+     301
+    ]
+   ],
+   "status": 200,
+   "heading": [
+    "Viewing all blog posts by yeast"
+   ]
+  },
+  "/blog/tags/fermentation": {
+   "redirects": [
+    [
+     "/blog/tags/fermentation/",
+     301
+    ]
+   ],
+   "status": 200,
+   "heading": [
+    "Viewing all blog posts by fermentation"
+   ]
+  }
+ }
+}

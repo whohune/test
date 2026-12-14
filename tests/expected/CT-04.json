@@ -1,0 +1,20 @@
+{
+ "mails": [
+  {
+   "to": [
+    "us@example.com"
+   ],
+   "from": "you@example.com",
+   "subject": "Contact message from Wagtail Demo site",
+   "body": "Subject: Hello\nYour Name: Kim\nYour Email: kim@example.com\nPurpose: Comment\nBody: Fresh bread please"
+  }
+ ],
+ "new_submissions": 1,
+ "saved": {
+  "subject": "Hello",
+  "your_name": "Kim",
+  "your_email": "kim@example.com",
+  "purpose": "Comment",
+  "body": "Fresh bread please"
+ }
+}

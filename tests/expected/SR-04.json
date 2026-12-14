@@ -1,0 +1,16 @@
+{
+ "none": {
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "links": []
+ },
+ "empty": {
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "links": []
+ }
+}

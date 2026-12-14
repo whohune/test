@@ -1,0 +1,374 @@
+{
+ "(없음)": {
+  "lines": [
+   "Breads",
+   "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+   "Extra Loaf 3",
+   "Extra Loaf 2",
+   "Extra Loaf 1",
+   "Bolani",
+   "Origin Afghanistan",
+   "Type Flatbread",
+   "Black bread",
+   "Origin Scandinavia",
+   "Type Rye bread",
+   "Bhakri",
+   "Origin India Pakistan",
+   "Type Unleavened Flatbread",
+   "Bazin",
+   "Origin Libya",
+   "Type Unleavened bread",
+   "Bammy",
+   "Origin Jamaica",
+   "Type Flatbread",
+   "Baguette",
+   "Origin France",
+   "Type Yeast bread",
+   "Bagel",
+   "Origin Polish/Ashkenazi Jewish",
+   "Type Yeast bread",
+   "Arepa",
+   "Origin South America (Northern)",
+   "Type Cornbread",
+   "Appam",
+   "Origin India (Kerala) Sri Lanka",
+   "Type Varies widely",
+   "previous",
+   "1 (current)",
+   "2",
+   "next"
+  ],
+  "bread_links": [
+   [
+    "Extra Loaf 3",
+    "/breads/extra-loaf-3/"
+   ],
+   [
+    "Extra Loaf 2",
+    "/breads/extra-loaf-2/"
+   ],
+   [
+    "Extra Loaf 1",
+    "/breads/extra-loaf-1/"
+   ],
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ]
+  ],
+  "pager": [
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ]
+ },
+ "?page=1": {
+  "lines": [
+   "Breads",
+   "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+   "Extra Loaf 3",
+   "Extra Loaf 2",
+   "Extra Loaf 1",
+   "Bolani",
+   "Origin Afghanistan",
+   "Type Flatbread",
+   "Black bread",
+   "Origin Scandinavia",
+   "Type Rye bread",
+   "Bhakri",
+   "Origin India Pakistan",
+   "Type Unleavened Flatbread",
+   "Bazin",
+   "Origin Libya",
+   "Type Unleavened bread",
+   "Bammy",
+   "Origin Jamaica",
+   "Type Flatbread",
+   "Baguette",
+   "Origin France",
+   "Type Yeast bread",
+   "Bagel",
+   "Origin Polish/Ashkenazi Jewish",
+   "Type Yeast bread",
+   "Arepa",
+   "Origin South America (Northern)",
+   "Type Cornbread",
+   "Appam",
+   "Origin India (Kerala) Sri Lanka",
+   "Type Varies widely",
+   "previous",
+   "1 (current)",
+   "2",
+   "next"
+  ],
+  "bread_links": [
+   [
+    "Extra Loaf 3",
+    "/breads/extra-loaf-3/"
+   ],
+   [
+    "Extra Loaf 2",
+    "/breads/extra-loaf-2/"
+   ],
+   [
+    "Extra Loaf 1",
+    "/breads/extra-loaf-1/"
+   ],
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ]
+  ],
+  "pager": [
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ]
+ },
+ "?page=2": {
+  "lines": [
+   "Breads",
+   "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+   "Anpan",
+   "Origin Japan",
+   "Type Sweet bun",
+   "Anadama",
+   "Origin United States (New England)",
+   "Type Yeast bread",
+   "previous",
+   "1",
+   "2 (current)",
+   "next"
+  ],
+  "bread_links": [
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "pager": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ]
+  ]
+ },
+ "?page=abc": {
+  "lines": [
+   "Breads",
+   "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+   "Extra Loaf 3",
+   "Extra Loaf 2",
+   "Extra Loaf 1",
+   "Bolani",
+   "Origin Afghanistan",
+   "Type Flatbread",
+   "Black bread",
+   "Origin Scandinavia",
+   "Type Rye bread",
+   "Bhakri",
+   "Origin India Pakistan",
+   "Type Unleavened Flatbread",
+   "Bazin",
+   "Origin Libya",
+   "Type Unleavened bread",
+   "Bammy",
+   "Origin Jamaica",
+   "Type Flatbread",
+   "Baguette",
+   "Origin France",
+   "Type Yeast bread",
+   "Bagel",
+   "Origin Polish/Ashkenazi Jewish",
+   "Type Yeast bread",
+   "Arepa",
+   "Origin South America (Northern)",
+   "Type Cornbread",
+   "Appam",
+   "Origin India (Kerala) Sri Lanka",
+   "Type Varies widely",
+   "previous",
+   "1 (current)",
+   "2",
+   "next"
+  ],
+  "bread_links": [
+   [
+    "Extra Loaf 3",
+    "/breads/extra-loaf-3/"
+   ],
+   [
+    "Extra Loaf 2",
+    "/breads/extra-loaf-2/"
+   ],
+   [
+    "Extra Loaf 1",
+    "/breads/extra-loaf-1/"
+   ],
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ]
+  ],
+  "pager": [
+   [
+    "2",
+    "?page=&page=2"
+   ],
+   [
+    "next",
+    "?page=2"
+   ]
+  ]
+ },
+ "?page=99": {
+  "lines": [
+   "Breads",
+   "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+   "Anpan",
+   "Origin Japan",
+   "Type Sweet bun",
+   "Anadama",
+   "Origin United States (New England)",
+   "Type Yeast bread",
+   "previous",
+   "1",
+   "2 (current)",
+   "next"
+  ],
+  "bread_links": [
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "pager": [
+   [
+    "previous",
+    "?page=1"
+   ],
+   [
+    "1",
+    "?page=&page=1"
+   ]
+  ]
+ }
+}

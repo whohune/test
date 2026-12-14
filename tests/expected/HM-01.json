@@ -1,0 +1,14 @@
+{
+ "hero": [
+  "Welcome to the Wagtail Bakery!",
+  "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+  "Learn more about Wagtail"
+ ],
+ "cta": [
+  [
+   "Learn more about Wagtail",
+   "/about/"
+  ]
+ ],
+ "images": 14
+}

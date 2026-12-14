@@ -1,0 +1,46 @@
+{
+ "/breads/anadama-bread/": {
+  "lines": [
+   "Anadama",
+   "It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters.",
+   "Origin",
+   "United States (New England)",
+   "Type",
+   "Yeast bread"
+  ],
+  "images": 2
+ },
+ "/breads/bagel/": {
+  "lines": [
+   "Bagel",
+   "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+   "Origin",
+   "Polish/Ashkenazi Jewish",
+   "Type",
+   "Yeast bread"
+  ],
+  "images": 2
+ },
+ "/breads/black-bread/": {
+  "lines": [
+   "Black bread",
+   "Rye bread is a type of bread made with various proportions of flour from rye grain",
+   "Origin",
+   "Scandinavia",
+   "Type",
+   "Rye bread"
+  ],
+  "images": 2
+ },
+ "/breads/bolani/": {
+  "lines": [
+   "Bolani",
+   "Perakai is made for special occasions like birthday parties, engagement parties or holidays.",
+   "Origin",
+   "Afghanistan",
+   "Type",
+   "Flatbread"
+  ],
+  "images": 2
+ }
+}

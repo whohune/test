@@ -1,0 +1,18 @@
+{
+ "status": 404,
+ "title": "Wagtail demo bakery",
+ "lines": [
+  "The Wagtail Bakery",
+  "Toggle navigation",
+  "Breads",
+  "Locations",
+  "Blog",
+  "Gallery",
+  "Contact Us",
+  "About",
+  "Page not found",
+  "Sorry, this page could not be found.",
+  "Copyright The Wagtail Bakery , 2019. All rights reserved.",
+  "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+ ]
+}

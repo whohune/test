@@ -26,7 +26,6 @@ except ImportError:  # 원본 판(Wagtail 2.16)
 
 REPO = settings.BASE_DIR
 EXPECTED_DIR = os.path.join(REPO, 'tests', 'expected')
-DRAFT_DIR = os.path.join(REPO, 'notes', 'expected-draft')  # [초안 쓰기] 사람이 expected로 옮긴 뒤 지운다
 FIXTURE_DIR = os.path.join(settings.PROJECT_DIR, 'base', 'fixtures')
 FIXTURE_FILE = os.path.join(FIXTURE_DIR, 'bakerydemo.json')
 
@@ -213,12 +212,7 @@ def expect(case, feature_id, observed, unordered=()):
     observed = _roundtrip(observed)
     path = os.path.join(EXPECTED_DIR, feature_id + '.json')
     if not os.path.exists(path):
-        # [초안 쓰기] 기대값이 없으면 원본이 낸 출력을 notes/expected-draft/에 쓴다. 사람이 옮긴 뒤 이 줄들을 지운다.
-        os.makedirs(DRAFT_DIR, exist_ok=True)
-        with open(os.path.join(DRAFT_DIR, feature_id + '.json'), 'w', encoding='utf-8', newline='\n') as f:
-            json.dump(observed, f, ensure_ascii=False, indent=1)
-            f.write('\n')
-        case.fail('기대값 없음: tests/expected/%s.json (초안: notes/expected-draft/%s.json)' % (feature_id, feature_id))
+        case.fail('기대값 파일이 없다: tests/expected/%s.json (테스트는 기대값을 만들지 않는다)' % feature_id)
     with open(path, encoding='utf-8') as f:
         expected = json.load(f)
     if unordered:

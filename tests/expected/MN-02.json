@@ -1,0 +1,155 @@
+{
+ "/": {
+  "menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "active": []
+ },
+ "/blog/": {
+  "menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "active": [
+   "Blog"
+  ]
+ },
+ "/blog/wild-yeast/": {
+  "menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "active": [
+   "Blog"
+  ]
+ },
+ "/about/": {
+  "menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "active": [
+   "About"
+  ]
+ },
+ "/locations/new-york/": {
+  "menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "active": [
+   "Locations"
+  ]
+ }
+}

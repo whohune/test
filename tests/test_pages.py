@@ -4,7 +4,7 @@ import re
 from . import extra_data as extra
 from .helpers import (
     OriginalSiteTestCase, between, blocks, count_images, expect, links, main_of, messages_of,
-    split_at,
+    soup_of, split_at,
 )
 
 
@@ -97,9 +97,10 @@ class BlogTests(OriginalSiteTestCase):
         buttons = [l for l in links(main_of(soup)) if l[1].startswith('/blog/tags/')]
         followed = {}
         for _, href in buttons:
-            response, tag_soup = self.get(href)
-            lines = blocks(main_of(tag_soup))
+            response = self.client.get(href, follow=True)  # 단추 주소는 끝 /가 없어 301로 넘어간다
+            lines = blocks(main_of(soup_of(response)))
             followed[href] = {
+                'redirects': [list(step) for step in response.redirect_chain],
                 'status': response.status_code,
                 'heading': [x for x in lines if x.startswith('Viewing all blog posts by')],
             }
@@ -108,7 +109,6 @@ class BlogTests(OriginalSiteTestCase):
     def test_bl_06_unknown_tag(self):
         """BL-06 없는 태그 주소로 간다 → 블로그 목록으로 돌아오고 안내가 뜬다"""
         response = self.client.get('/blog/tags/no-such-tag/', follow=True)
-        from .helpers import soup_of
         soup = soup_of(response)
         expect(self, 'BL-06', {
             'chain': [list(step) for step in response.redirect_chain],

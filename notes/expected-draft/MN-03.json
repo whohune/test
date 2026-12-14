@@ -1,41 +1,39 @@
 {
- "menu": [
-  [
-   "Breads",
-   "/breads/"
-  ],
-  [
-   "Menu Sourdough",
-   "/breads/menu-sourdough/"
-  ],
-  [
-   "Locations",
-   "/locations/"
-  ],
-  [
-   "Blog",
-   "/blog/"
-  ],
-  [
-   "Gallery",
-   "/gallery/"
-  ],
-  [
-   "Contact Us",
-   "/contact-us/"
-  ],
-  [
-   "About",
-   "/about/"
-  ]
- ],
- "lines": [
-  "Breads",
-  "Menu Sourdough",
-  "Locations",
-  "Blog",
-  "Gallery",
-  "Contact Us",
-  "About"
+ "tree": [
+  {
+   "text": "Breads",
+   "href": "/breads/",
+   "submenu": [
+    [
+     "Menu Sourdough",
+     "/breads/menu-sourdough/"
+    ]
+   ]
+  },
+  {
+   "text": "Locations",
+   "href": "/locations/",
+   "submenu": []
+  },
+  {
+   "text": "Blog",
+   "href": "/blog/",
+   "submenu": []
+  },
+  {
+   "text": "Gallery",
+   "href": "/gallery/",
+   "submenu": []
+  },
+  {
+   "text": "Contact Us",
+   "href": "/contact-us/",
+   "submenu": []
+  },
+  {
+   "text": "About",
+   "href": "/about/",
+   "submenu": []
+  }
  ]
 }

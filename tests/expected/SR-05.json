@@ -1,0 +1,22 @@
+{
+ "(없음)": {
+  "count": 10,
+  "has_pager": false
+ },
+ "1": {
+  "count": 10,
+  "has_pager": false
+ },
+ "2": {
+  "count": 2,
+  "has_pager": false
+ },
+ "abc": {
+  "count": 10,
+  "has_pager": false
+ },
+ "99": {
+  "count": 2,
+  "has_pager": false
+ }
+}

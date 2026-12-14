@@ -1,0 +1,15 @@
+{
+ "chain": [
+  [
+   "/blog/",
+   302
+  ]
+ ],
+ "messages": [
+  "There are no blog posts tagged with \"no-such-tag\""
+ ],
+ "heading": [
+  "Blog",
+  "Welcome to our blog"
+ ]
+}

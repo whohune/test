@@ -1,0 +1,91 @@
+{
+ "bread:lines": [
+  "Search results",
+  "You searched for “bread”",
+  "Bread Bagel",
+  "Bread Black bread",
+  "Blog post: Bread and Circuses",
+  "Blog post: The Great Icelandic Baking Show",
+  "Blog post: The Joy of (Baking) Soda",
+  "Blog post: The Greatest Thing Since Sliced Bread"
+ ],
+ "bread:links": [
+  [
+   "Bagel",
+   "/breads/bagel/"
+  ],
+  [
+   "Black bread",
+   "/breads/black-bread/"
+  ],
+  [
+   "Bread and Circuses",
+   "/blog/bread-circuses/"
+  ],
+  [
+   "The Great Icelandic Baking Show",
+   "/blog/icelandic-baking/"
+  ],
+  [
+   "The Joy of (Baking) Soda",
+   "/blog/joy-baking-soda/"
+  ],
+  [
+   "The Greatest Thing Since Sliced Bread",
+   "/blog/sliced-bread/"
+  ]
+ ],
+ "baking:lines": [
+  "Search results",
+  "You searched for “baking”",
+  "Bread Bammy",
+  "Blog post: Tracking Wild Yeast",
+  "Blog post: Bread and Circuses",
+  "Blog post: The Great Icelandic Baking Show",
+  "Blog post: The Joy of (Baking) Soda"
+ ],
+ "baking:links": [
+  [
+   "Bammy",
+   "/breads/bammy/"
+  ],
+  [
+   "Tracking Wild Yeast",
+   "/blog/wild-yeast/"
+  ],
+  [
+   "Bread and Circuses",
+   "/blog/bread-circuses/"
+  ],
+  [
+   "The Great Icelandic Baking Show",
+   "/blog/icelandic-baking/"
+  ],
+  [
+   "The Joy of (Baking) Soda",
+   "/blog/joy-baking-soda/"
+  ]
+ ],
+ "yeast:lines": [
+  "Search results",
+  "You searched for “yeast”",
+  "Blog post: Tracking Wild Yeast"
+ ],
+ "yeast:links": [
+  [
+   "Tracking Wild Yeast",
+   "/blog/wild-yeast/"
+  ]
+ ],
+ "Hof:lines": [
+  "Search results",
+  "You searched for “Hof”",
+  "Location: Hof"
+ ],
+ "Hof:links": [
+  [
+   "Hof",
+   "/locations/new-york/"
+  ]
+ ]
+}

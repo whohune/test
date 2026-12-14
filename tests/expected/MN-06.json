@@ -1,0 +1,47 @@
+{
+ "/": {
+  "lines": [],
+  "links": []
+ },
+ "/blog/": {
+  "lines": [
+   "Home",
+   "Blog"
+  ],
+  "links": [
+   [
+    "Home",
+    "/"
+   ]
+  ]
+ },
+ "/blog/wild-yeast/": {
+  "lines": [
+   "Home",
+   "Blog",
+   "Tracking Wild Yeast"
+  ],
+  "links": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ]
+  ]
+ },
+ "/about/": {
+  "lines": [
+   "Home",
+   "About"
+  ],
+  "links": [
+   [
+    "Home",
+    "/"
+   ]
+  ]
+ }
+}

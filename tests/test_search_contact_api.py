@@ -127,7 +127,10 @@ class ApiTests(OriginalSiteTestCase):
 
     def test_ap_01_pages_list(self):
         """AP-01 /api/v2/pages/ → 공개 페이지 목록이 JSON으로 나온다"""
-        expect(self, 'AP-01', {'default': self.api('/api/v2/pages/'), 'all': self.api('/api/v2/pages/?limit=50')})
+        expect(self, 'AP-01', {
+            'default': self.api('/api/v2/pages/'), 'next': self.api('/api/v2/pages/?offset=20'),
+            'over_limit': self.api('/api/v2/pages/?limit=50'),
+        })
 
     def test_ap_02_page_detail(self):
         """AP-02 /api/v2/pages/<번호>/ → 그 페이지의 필드 전체가 나온다"""
@@ -146,7 +149,7 @@ class ApiTests(OriginalSiteTestCase):
 
     def test_ap_04_images(self):
         """AP-04 /api/v2/images/ → 이미지 목록이 JSON으로 나온다"""
-        expect(self, 'AP-04', {'list': self.api('/api/v2/images/?limit=50'),
+        expect(self, 'AP-04', {'list': self.api('/api/v2/images/'), 'next': self.api('/api/v2/images/?offset=20'),
                                'one': self.api('/api/v2/images/%d/' % Image.objects.order_by('pk').first().pk)})
 
     def test_ap_05_documents(self):
